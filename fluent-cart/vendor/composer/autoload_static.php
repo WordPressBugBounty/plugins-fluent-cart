@@ -7,13 +7,12 @@ namespace Composer\Autoload;
 class ComposerStaticInitb2eff533900bbaf3c7b668b284ce4755
 {
     public static $files = array (
-        '6e3fae29631ef280660b3cdad06f25a8' => __DIR__ . '/..' . '/symfony/deprecation-contracts/function.php',
         '5acfa953fb947d9c094f156813b35f4f' => __DIR__ . '/..' . '/wpfluent/framework/src/WPFluent/Support/mbstring-loader.php',
         '9680a2abca0f3f510cf2fd1b6d61afe6' => __DIR__ . '/../..' . '/boot/globals.php',
     );
 
     public static $prefixLengthsPsr4 = array (
-        'F' => 
+        'F' =>
         array (
             'FluentCart\\Framework\\' => 21,
             'FluentCart\\Dev\\' => 15,
@@ -23,19 +22,19 @@ class ComposerStaticInitb2eff533900bbaf3c7b668b284ce4755
     );
 
     public static $prefixDirsPsr4 = array (
-        'FluentCart\\Framework\\' => 
+        'FluentCart\\Framework\\' =>
         array (
             0 => __DIR__ . '/..' . '/wpfluent/framework/src/WPFluent',
         ),
-        'FluentCart\\Dev\\' => 
+        'FluentCart\\Dev\\' =>
         array (
             0 => __DIR__ . '/../..' . '/dev',
         ),
-        'FluentCart\\App\\' => 
+        'FluentCart\\App\\' =>
         array (
             0 => __DIR__ . '/../..' . '/app',
         ),
-        'FluentCart\\Api\\' => 
+        'FluentCart\\Api\\' =>
         array (
             0 => __DIR__ . '/../..' . '/api',
         ),
@@ -547,6 +546,7 @@ class ComposerStaticInitb2eff533900bbaf3c7b668b284ce4755
         'FluentCart\\App\\Modules\\PaymentMethods\\PromoGateways\\Addons\\RazorpayAddon' => __DIR__ . '/../..' . '/app/Modules/PaymentMethods/PromoGateways/Addons/RazorpayAddon.php',
         'FluentCart\\App\\Modules\\PaymentMethods\\PromoGateways\\Addons\\SquareAddon' => __DIR__ . '/../..' . '/app/Modules/PaymentMethods/PromoGateways/Addons/SquareAddon.php',
         'FluentCart\\App\\Modules\\PaymentMethods\\PromoGateways\\Addons\\SslcommerzAddon' => __DIR__ . '/../..' . '/app/Modules/PaymentMethods/PromoGateways/Addons/SslcommerzAddon.php',
+        'FluentCart\\App\\Modules\\PaymentMethods\\PromoGateways\\Addons\\StripeManagedPaymentsAddon' => __DIR__ . '/../..' . '/app/Modules/PaymentMethods/PromoGateways/Addons/StripeManagedPaymentsAddon.php',
         'FluentCart\\App\\Modules\\PaymentMethods\\PromoGateways\\Pro\\AuthorizeNetPromo' => __DIR__ . '/../..' . '/app/Modules/PaymentMethods/PromoGateways/Pro/AuthorizeNetPromo.php',
         'FluentCart\\App\\Modules\\PaymentMethods\\PromoGateways\\Pro\\MolliePromo' => __DIR__ . '/../..' . '/app/Modules/PaymentMethods/PromoGateways/Pro/MolliePromo.php',
         'FluentCart\\App\\Modules\\PaymentMethods\\PromoGateways\\Pro\\PaddlePromo' => __DIR__ . '/../..' . '/app/Modules/PaymentMethods/PromoGateways/Pro/PaddlePromo.php',
