@@ -191,9 +191,17 @@ class OrderParser extends BaseParser
             }
 
             if ($code === 'order.subscription_details') {
-                if ($order->subscriptions && $order->subscriptions->count() > 0) {
+                $subscriptions = $order->subscriptions;
+                // A renewal order has neither the subscription nor the checkout timezone
+                // for its dates; the order it renews has both. empty(): the email
+                // preview's sample order has no parentOrder.
+                if ((!$subscriptions || $subscriptions->isEmpty()) && !empty($order->parentOrder)) {
+                    $order = $order->parentOrder;
+                    $subscriptions = $order->subscriptions;
+                }
+                if ($subscriptions && $subscriptions->count() > 0) {
                     return \FluentCart\App\App::make('view')->make('invoice.parts.subscription_items', [
-                        'subscriptions' => $order->subscriptions,
+                        'subscriptions' => $subscriptions,
                         'order'         => $order
                     ]);
                 }

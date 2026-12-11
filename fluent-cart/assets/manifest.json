@@ -519,14 +519,15 @@
     "imports": [
       "_vendor-vue.js",
       "__plugin-vue_export-helper.js",
+      "_Translator.js",
       "_DynamicIcon.js",
+      "_SettingRow.js",
       "_IconButton.js",
       "_Model.js",
       "_common.js",
       "_TableWrapper.js",
       "_Arr.js",
       "_Asset.js",
-      "_Translator.js",
       "_CurrencyFormatter.js",
       "_vendor-dayjs.js",
       "_Rest.js",
@@ -535,7 +536,8 @@
       "_CardBody.js",
       "_CardHeader.js",
       "_OrderCustomerInformation.js",
-      "_module-dayjs.js"
+      "_module-dayjs.js",
+      "_useExport.js"
     ]
   },
   "_ExtensionComponent.js": {
@@ -701,6 +703,13 @@
       "__plugin-vue_export-helper.js"
     ]
   },
+  "_PartStyleSettings.js": {
+    "file": "chunks/PartStyleSettings.js",
+    "name": "PartStyleSettings",
+    "imports": [
+      "_jsx-runtime.js"
+    ]
+  },
   "_Permission.js": {
     "file": "chunks/Permission.js",
     "name": "Permission",
@@ -716,7 +725,8 @@
       "_SingleProductContext.js",
       "_ErrorBoundary.js",
       "_BlockEditorTranslator.js",
-      "_useProductSwatchPreview.js"
+      "_useProductSwatchPreview.js",
+      "_cardButtonState.js"
     ]
   },
   "_ProductContainerContext.js": {
@@ -745,6 +755,17 @@
       "_BlockEditorTranslator.js"
     ]
   },
+  "_ProductSourceControl.js": {
+    "file": "chunks/ProductSourceControl.js",
+    "name": "ProductSourceControl",
+    "imports": [
+      "_jsx-runtime.js",
+      "_SelectProductModal.js",
+      "_BlockEditorTranslator.js",
+      "_SegmentedToggle.js",
+      "_Icons.js"
+    ]
+  },
   "_ProductVariationSelector.css": {
     "file": "assets/ProductVariationSelector.css",
     "src": "_ProductVariationSelector.css"
@@ -766,6 +787,21 @@
   "_Rest.js": {
     "file": "chunks/Rest.js",
     "name": "Rest"
+  },
+  "_ReviewProductPanel.js": {
+    "file": "chunks/ReviewProductPanel.js",
+    "name": "ReviewProductPanel",
+    "imports": [
+      "_jsx-runtime.js",
+      "_EditorPanel.js",
+      "_EditorPanelRow.js",
+      "_ProductSourceControl.js",
+      "_BlockEditorTranslator.js",
+      "_index4.js",
+      "_SelectProductModal.js",
+      "_Icons.js",
+      "_add-query-args.js"
+    ]
   },
   "_RouteCell.js": {
     "file": "chunks/RouteCell.js",
@@ -1046,13 +1082,20 @@
       "assets/app.css"
     ]
   },
+  "_cardButtonState.js": {
+    "file": "chunks/cardButtonState.js",
+    "name": "cardButtonState"
+  },
   "_carrierNotices.js": {
     "file": "chunks/carrierNotices.js",
     "name": "carrierNotices"
   },
   "_colorPresets.js": {
     "file": "chunks/colorPresets.js",
-    "name": "colorPresets"
+    "name": "colorPresets",
+    "imports": [
+      "_Translator.js"
+    ]
   },
   "_common.js": {
     "file": "chunks/common.js",
@@ -1080,6 +1123,10 @@
     "dynamicImports": [
       "resources/admin/Modules/Products/parts/FluentPlayerVideoTab.vue"
     ]
+  },
+  "_galleryLayout.js": {
+    "file": "chunks/galleryLayout.js",
+    "name": "galleryLayout"
   },
   "_galleryTabs.js": {
     "file": "chunks/galleryTabs.js",
@@ -1179,14 +1226,7 @@
   },
   "_productLoadFailure.js": {
     "file": "chunks/productLoadFailure.js",
-    "name": "productLoadFailure",
-    "imports": [
-      "_jsx-runtime.js",
-      "_SelectProductModal.js",
-      "_BlockEditorTranslator.js",
-      "_SegmentedToggle.js",
-      "_Icons.js"
-    ]
+    "name": "productLoadFailure"
   },
   "_productService.js": {
     "file": "chunks/productService.js",
@@ -1195,6 +1235,10 @@
       "_Translator.js",
       "_CurrencyFormatter.js"
     ]
+  },
+  "_productVariationContent.js": {
+    "file": "chunks/productVariationContent.js",
+    "name": "productVariationContent"
   },
   "_radioGroupKeyboardNavigation.js": {
     "file": "chunks/radioGroupKeyboardNavigation.js",
@@ -1208,21 +1252,19 @@
     "file": "chunks/restError.js",
     "name": "restError"
   },
+  "_restrictedPlacement.js": {
+    "file": "chunks/restrictedPlacement.js",
+    "name": "restrictedPlacement"
+  },
   "_reviewBlockShared.js": {
     "file": "chunks/reviewBlockShared.js",
     "name": "reviewBlockShared",
     "imports": [
-      "_jsx-runtime.js",
-      "_EditorPanel.js",
-      "_EditorPanelRow.js",
-      "_productLoadFailure.js",
-      "_BlockEditorTranslator.js",
       "_index4.js",
-      "_SelectProductModal.js",
-      "_Icons.js",
-      "_add-query-args.js",
       "_SingleProductContext.js",
-      "_safeProductId.js"
+      "_productLoadFailure.js",
+      "_safeProductId.js",
+      "_add-query-args.js"
     ]
   },
   "_reviewPresets.js": {
@@ -1253,6 +1295,10 @@
       "_DynamicIcon.js"
     ]
   },
+  "_tabKeys.js": {
+    "file": "chunks/tabKeys.js",
+    "name": "tabKeys"
+  },
   "_useCarriers.js": {
     "file": "chunks/useCarriers.js",
     "name": "useCarriers",
@@ -1281,7 +1327,8 @@
       "_vendor-vue.js",
       "_Rest.js",
       "_Notify.js",
-      "_Translator.js"
+      "_Translator.js",
+      "_Arr.js"
     ]
   },
   "_useMasonryGrid.js": {
@@ -1298,6 +1345,10 @@
       "_BlockEditorTranslator.js",
       "_product-attribute-swatches.js"
     ]
+  },
+  "_useThemeUnits.js": {
+    "file": "chunks/useThemeUnits.js",
+    "name": "useThemeUnits"
   },
   "_vendor-dayjs.js": {
     "file": "chunks/vendor-dayjs.js",
@@ -3831,6 +3882,20 @@
       "__plugin-vue_export-helper.js"
     ]
   },
+  "resources/admin/BlockEditor/BundleItems/BundleItemsBlockEditor.jsx": {
+    "file": "BundleItemsBlockEditor.js",
+    "name": "BundleItemsBlockEditor",
+    "src": "resources/admin/BlockEditor/BundleItems/BundleItemsBlockEditor.jsx",
+    "isEntry": true,
+    "imports": [
+      "_jsx-runtime.js",
+      "_BlockEditorTranslator.js",
+      "_SingleProductContext.js",
+      "_Icons.js",
+      "_PartStyleSettings.js",
+      "_reviewStar2.js"
+    ]
+  },
   "resources/admin/BlockEditor/Buttons/AddToCartButtonBlockEditor.jsx": {
     "file": "AddToCartButtonBlockEditor.js",
     "name": "AddToCartButtonBlockEditor",
@@ -3839,6 +3904,8 @@
     "imports": [
       "_jsx-runtime.js",
       "_BlockEditorTranslator.js",
+      "_insideProductInfo.js",
+      "_restrictedPlacement.js",
       "_index4.js",
       "_SingleProductContext.js",
       "_Icons.js",
@@ -3857,6 +3924,8 @@
     "imports": [
       "_jsx-runtime.js",
       "_BlockEditorTranslator.js",
+      "_insideProductInfo.js",
+      "_restrictedPlacement.js",
       "_index4.js",
       "_SelectVariationModal.js",
       "_Icons.js",
@@ -3886,10 +3955,12 @@
       "_index4.js",
       "_EditorPanel.js",
       "_EditorPanelRow.js",
-      "_productLoadFailure.js",
+      "_ProductSourceControl.js",
       "_SingleProductContext.js",
+      "_productLoadFailure.js",
       "_Icons.js",
       "_safeProductId.js",
+      "_insideProductInfo.js",
       "_add-query-args.js",
       "_SelectProductModal.js",
       "_ProductListItem.js",
@@ -4088,6 +4159,36 @@
     "src": "resources/admin/BlockEditor/Excerpt/style/excerpt-block-editor.scss",
     "isEntry": true
   },
+  "resources/admin/BlockEditor/GalleryContent/GalleryContentBlockEditor.jsx": {
+    "file": "GalleryContentBlockEditor.js",
+    "name": "GalleryContentBlockEditor",
+    "src": "resources/admin/BlockEditor/GalleryContent/GalleryContentBlockEditor.jsx",
+    "isEntry": true,
+    "imports": [
+      "_jsx-runtime.js",
+      "_BlockEditorTranslator.js",
+      "_SingleProductContext.js",
+      "_Icons.js",
+      "_useThemeUnits.js",
+      "_galleryLayout.js",
+      "_reviewStar2.js"
+    ]
+  },
+  "resources/admin/BlockEditor/GalleryControls/GalleryControlsBlockEditor.jsx": {
+    "file": "GalleryControlsBlockEditor.js",
+    "name": "GalleryControlsBlockEditor",
+    "src": "resources/admin/BlockEditor/GalleryControls/GalleryControlsBlockEditor.jsx",
+    "isEntry": true,
+    "imports": [
+      "_jsx-runtime.js",
+      "_BlockEditorTranslator.js",
+      "_SingleProductContext.js",
+      "_Icons.js",
+      "_useThemeUnits.js",
+      "_galleryLayout.js",
+      "_reviewStar2.js"
+    ]
+  },
   "resources/admin/BlockEditor/MediaCarousel/InnerBlocks/InnerBlocks.jsx": {
     "file": "InnerBlocks2.js",
     "name": "InnerBlocks",
@@ -4214,10 +4315,12 @@
       "_EditorPanel.js",
       "_EditorPanelRow.js",
       "_SegmentedToggle.js",
+      "_ProductSourceControl.js",
       "_productLoadFailure.js",
       "_ErrorBoundary.js",
       "_CardLayoutSettings.js",
       "_safeProductId.js",
+      "_cardButtonState.js",
       "_add-query-args.js",
       "_SingleProductContext.js",
       "_Icons.js",
@@ -4251,7 +4354,8 @@
       "_BlockEditorTranslator.js",
       "_ErrorBoundary.js",
       "_useProductSwatchPreview.js",
-      "_product-attribute-swatches.js"
+      "_product-attribute-swatches.js",
+      "_cardButtonState.js"
     ]
   },
   "resources/admin/BlockEditor/ProductCarousel/ProductCarousel.png": {
@@ -4352,6 +4456,7 @@
       "_CustomSelect.js",
       "_SelectProductModal.js",
       "_SingleProductContext.js",
+      "_galleryLayout.js",
       "_safeProductId.js",
       "_add-query-args.js",
       "_reviewStar2.js",
@@ -4407,10 +4512,11 @@
       "_jsx-runtime.js",
       "_Icons.js",
       "_index4.js",
-      "_productLoadFailure.js",
+      "_ProductSourceControl.js",
       "_EditorPanel.js",
       "_EditorPanelRow.js",
       "_BlockEditorTranslator.js",
+      "_productLoadFailure.js",
       "_SingleProductContext.js",
       "_safeProductId.js",
       "_add-query-args.js",
@@ -4438,19 +4544,22 @@
     "imports": [
       "_jsx-runtime.js",
       "_BlockEditorTranslator.js",
-      "_index4.js",
+      "_SelectVariationModal.js",
       "_EditorPanel.js",
       "_EditorPanelRow.js",
       "_ErrorBoundary.js",
-      "_SingleProductContext.js",
+      "_reviewBlockShared.js",
       "_Icons.js",
+      "_PartStyleSettings.js",
+      "_ProductListItem.js",
+      "_index3.js",
+      "_index4.js",
+      "_add-query-args.js",
+      "_SingleProductContext.js",
+      "_productLoadFailure.js",
+      "_safeProductId.js",
       "_reviewStar2.js"
     ]
-  },
-  "resources/admin/BlockEditor/ProductPackageDescription/style/product-package-description-block-editor.scss": {
-    "file": "assets/product-package-description-block-editor.css",
-    "src": "resources/admin/BlockEditor/ProductPackageDescription/style/product-package-description-block-editor.scss",
-    "isEntry": true
   },
   "resources/admin/BlockEditor/ProductQuickView/ProductQuickViewBlockEditor.jsx": {
     "file": "ProductQuickViewBlockEditor.js",
@@ -4467,6 +4576,7 @@
       "_SingleProductContext.js",
       "_useProductSwatchPreview.js",
       "_ProductButtonBlock.js",
+      "_cardButtonState.js",
       "_reviewStar2.js",
       "_product-attribute-swatches.js"
     ]
@@ -4486,9 +4596,10 @@
       "_BlockEditorTranslator.js",
       "_EditorPanel.js",
       "_EditorPanelRow.js",
+      "_ReviewProductPanel.js",
       "_reviewBlockShared.js",
       "_Icons.js",
-      "_productLoadFailure.js",
+      "_ProductSourceControl.js",
       "_SelectProductModal.js",
       "_index4.js",
       "_ProductListItem.js",
@@ -4497,6 +4608,7 @@
       "_SegmentedToggle.js",
       "_radioGroupKeyboardNavigation.js",
       "_SingleProductContext.js",
+      "_productLoadFailure.js",
       "_safeProductId.js",
       "_reviewStar2.js"
     ]
@@ -4516,10 +4628,11 @@
       "_BlockEditorTranslator.js",
       "_EditorPanel.js",
       "_EditorPanelRow.js",
+      "_ReviewProductPanel.js",
       "_reviewBlockShared.js",
       "_SingleProductOnlyNotice.js",
       "_Icons.js",
-      "_productLoadFailure.js",
+      "_ProductSourceControl.js",
       "_SelectProductModal.js",
       "_index4.js",
       "_ProductListItem.js",
@@ -4528,6 +4641,7 @@
       "_SegmentedToggle.js",
       "_radioGroupKeyboardNavigation.js",
       "_SingleProductContext.js",
+      "_productLoadFailure.js",
       "_safeProductId.js",
       "_reviewStar2.js"
     ]
@@ -4559,9 +4673,10 @@
       "_BlockEditorTranslator.js",
       "_EditorPanel.js",
       "_EditorPanelRow.js",
-      "_reviewBlockShared.js",
+      "_ReviewProductPanel.js",
       "_Icons.js",
-      "_productLoadFailure.js",
+      "_reviewBlockShared.js",
+      "_ProductSourceControl.js",
       "_SelectProductModal.js",
       "_index4.js",
       "_ProductListItem.js",
@@ -4569,9 +4684,10 @@
       "_add-query-args.js",
       "_SegmentedToggle.js",
       "_radioGroupKeyboardNavigation.js",
+      "_reviewStar2.js",
       "_SingleProductContext.js",
-      "_safeProductId.js",
-      "_reviewStar2.js"
+      "_productLoadFailure.js",
+      "_safeProductId.js"
     ]
   },
   "resources/admin/BlockEditor/ProductReviewList/style/product-review-list-block-editor.css": {
@@ -4589,9 +4705,10 @@
       "_BlockEditorTranslator.js",
       "_EditorPanel.js",
       "_EditorPanelRow.js",
-      "_reviewBlockShared.js",
+      "_ReviewProductPanel.js",
       "_Icons.js",
-      "_productLoadFailure.js",
+      "_reviewBlockShared.js",
+      "_ProductSourceControl.js",
       "_SelectProductModal.js",
       "_index4.js",
       "_ProductListItem.js",
@@ -4599,9 +4716,10 @@
       "_add-query-args.js",
       "_SegmentedToggle.js",
       "_radioGroupKeyboardNavigation.js",
+      "_reviewStar2.js",
       "_SingleProductContext.js",
-      "_safeProductId.js",
-      "_reviewStar2.js"
+      "_productLoadFailure.js",
+      "_safeProductId.js"
     ]
   },
   "resources/admin/BlockEditor/ProductReviewSummaryGroup/ProductReviewSummaryGroupBlockEditor.jsx": {
@@ -4611,13 +4729,14 @@
     "isEntry": true,
     "imports": [
       "_jsx-runtime.js",
+      "_ReviewProductPanel.js",
       "_reviewBlockShared.js",
       "_reviewPresets.js",
       "_SingleProductContext.js",
       "_Icons.js",
       "_EditorPanel.js",
       "_EditorPanelRow.js",
-      "_productLoadFailure.js",
+      "_ProductSourceControl.js",
       "_SelectProductModal.js",
       "_BlockEditorTranslator.js",
       "_index4.js",
@@ -4626,6 +4745,7 @@
       "_add-query-args.js",
       "_SegmentedToggle.js",
       "_radioGroupKeyboardNavigation.js",
+      "_productLoadFailure.js",
       "_safeProductId.js",
       "_reviewStar2.js"
     ]
@@ -4637,14 +4757,15 @@
     "isEntry": true,
     "imports": [
       "_jsx-runtime.js",
-      "_reviewBlockShared.js",
+      "_ReviewProductPanel.js",
       "_BlockEditorTranslator.js",
       "_reviewPresets.js",
+      "_reviewBlockShared.js",
       "_SingleProductContext.js",
       "_Icons.js",
       "_EditorPanel.js",
       "_EditorPanelRow.js",
-      "_productLoadFailure.js",
+      "_ProductSourceControl.js",
       "_SelectProductModal.js",
       "_index4.js",
       "_ProductListItem.js",
@@ -4652,6 +4773,7 @@
       "_add-query-args.js",
       "_SegmentedToggle.js",
       "_radioGroupKeyboardNavigation.js",
+      "_productLoadFailure.js",
       "_safeProductId.js",
       "_reviewStar2.js"
     ]
@@ -4669,17 +4791,19 @@
     "imports": [
       "_jsx-runtime.js",
       "_BlockEditorTranslator.js",
-      "_index4.js",
       "_SelectVariationModal.js",
       "_EditorPanel.js",
       "_EditorPanelRow.js",
-      "_ErrorBoundary.js",
-      "_SingleProductContext.js",
+      "_reviewBlockShared.js",
       "_Icons.js",
-      "_safeProductId.js",
-      "_add-query-args.js",
+      "_PartStyleSettings.js",
       "_ProductListItem.js",
       "_index3.js",
+      "_index4.js",
+      "_add-query-args.js",
+      "_SingleProductContext.js",
+      "_productLoadFailure.js",
+      "_safeProductId.js",
       "_reviewStar2.js"
     ]
   },
@@ -4736,6 +4860,22 @@
     "src": "resources/admin/BlockEditor/ProductTitle/style/product-title-block-editor.scss",
     "isEntry": true
   },
+  "resources/admin/BlockEditor/Quantity/QuantityBlockEditor.jsx": {
+    "file": "QuantityBlockEditor.js",
+    "name": "QuantityBlockEditor",
+    "src": "resources/admin/BlockEditor/Quantity/QuantityBlockEditor.jsx",
+    "isEntry": true,
+    "imports": [
+      "_jsx-runtime.js",
+      "_BlockEditorTranslator.js",
+      "_SingleProductContext.js",
+      "_Icons.js",
+      "_PartStyleSettings.js",
+      "_EditorPanel.js",
+      "_EditorPanelRow.js",
+      "_reviewStar2.js"
+    ]
+  },
   "resources/admin/BlockEditor/ReactSupport.js": {
     "file": "ReactSupport.js",
     "name": "ReactSupport",
@@ -4752,10 +4892,11 @@
       "_Icons.js",
       "_index4.js",
       "_BlockEditorTranslator.js",
-      "_productLoadFailure.js",
+      "_ProductSourceControl.js",
       "_SegmentedToggle.js",
       "_NumberStepper.js",
       "_add-query-args.js",
+      "_productLoadFailure.js",
       "_SingleProductContext.js",
       "_useMasonryGrid.js",
       "_safeProductId.js",
@@ -4838,6 +4979,7 @@
       "_ErrorBoundary.js",
       "_useProductSwatchPreview.js",
       "_product-attribute-swatches.js",
+      "_cardButtonState.js",
       "_product-card-masonry.js"
     ]
   },
@@ -4889,6 +5031,7 @@
       "_SingleProductContext.js",
       "_Icons.js",
       "_ErrorBoundary.js",
+      "_cardButtonState.js",
       "_reviewStar2.js"
     ]
   },
@@ -4905,13 +5048,15 @@
     "imports": [
       "_jsx-runtime.js",
       "_Icons.js",
-      "_SelectProductModal.js",
+      "_SelectVariationModal.js",
       "_EditorPanel.js",
       "_EditorPanelRow.js",
       "_BlockEditorTranslator.js",
       "_index4.js",
       "_SingleProductContext.js",
       "_safeProductId.js",
+      "_cardButtonState.js",
+      "_PartStyleSettings.js",
       "_add-query-args.js",
       "_reviewStar2.js",
       "_ProductListItem.js",
@@ -4930,6 +5075,53 @@
       "_reviewStar2.js"
     ]
   },
+  "resources/admin/BlockEditor/Tabs/TabsBlockEditor.jsx": {
+    "file": "TabsBlockEditor.js",
+    "name": "TabsBlockEditor",
+    "src": "resources/admin/BlockEditor/Tabs/TabsBlockEditor.jsx",
+    "isEntry": true,
+    "imports": [
+      "_jsx-runtime.js",
+      "_Icons.js",
+      "_BlockEditorTranslator.js",
+      "_EditorPanel.js",
+      "_EditorPanelRow.js",
+      "_reviewStar2.js"
+    ]
+  },
+  "resources/admin/BlockEditor/Tabs/style/tabs-block-editor.scss": {
+    "file": "assets/tabs-block-editor.css",
+    "src": "resources/admin/BlockEditor/Tabs/style/tabs-block-editor.scss",
+    "isEntry": true
+  },
+  "resources/admin/BlockEditor/VariationPrice/VariationPriceBlockEditor.jsx": {
+    "file": "VariationPriceBlockEditor.js",
+    "name": "VariationPriceBlockEditor",
+    "src": "resources/admin/BlockEditor/VariationPrice/VariationPriceBlockEditor.jsx",
+    "isEntry": true,
+    "imports": [
+      "_jsx-runtime.js",
+      "_BlockEditorTranslator.js",
+      "_SingleProductContext.js",
+      "_Icons.js",
+      "_PartStyleSettings.js",
+      "_reviewStar2.js"
+    ]
+  },
+  "resources/admin/BlockEditor/Variations/VariationsBlockEditor.jsx": {
+    "file": "VariationsBlockEditor.js",
+    "name": "VariationsBlockEditor",
+    "src": "resources/admin/BlockEditor/Variations/VariationsBlockEditor.jsx",
+    "isEntry": true,
+    "imports": [
+      "_jsx-runtime.js",
+      "_BlockEditorTranslator.js",
+      "_SingleProductContext.js",
+      "_Icons.js",
+      "_PartStyleSettings.js",
+      "_reviewStar2.js"
+    ]
+  },
   "resources/admin/BlockEditor/WriteAReviewButton/WriteAReviewButtonBlockEditor.jsx": {
     "file": "WriteAReviewButtonBlockEditor.js",
     "name": "WriteAReviewButtonBlockEditor",
@@ -4941,6 +5133,7 @@
       "_BlockEditorTranslator.js",
       "_EditorPanel.js",
       "_EditorPanelRow.js",
+      "_ReviewProductPanel.js",
       "_reviewBlockShared.js",
       "_SingleProductOnlyNotice.js",
       "_SingleProductContext.js",
@@ -4948,12 +5141,13 @@
       "_safeProductId.js",
       "_add-query-args.js",
       "_productLoadFailure.js",
+      "_ProductSourceControl.js",
       "_SelectProductModal.js",
       "_ProductListItem.js",
       "_index3.js",
-      "_reviewStar2.js",
       "_SegmentedToggle.js",
-      "_radioGroupKeyboardNavigation.js"
+      "_radioGroupKeyboardNavigation.js",
+      "_reviewStar2.js"
     ]
   },
   "resources/admin/BlockEditor/WriteAReviewButton/style/write-a-review-button-block-editor.scss": {
@@ -5043,15 +5237,15 @@
       "_productService.js",
       "_CurrencyFormatter.js",
       "_preload-helper.js",
-      "_Asset.js",
       "_SettingRow.js",
+      "_Asset.js",
+      "_useExport.js",
       "_Activity.js",
       "_Badge.js",
       "_RouteCell.js",
       "_DynamicTemplateParser.js",
       "_colorPresets.js",
       "_MediaInput.js",
-      "_useExport.js",
       "_AdminNotice.js",
       "_ProductVariationSelector.js",
       "_Field.js",
@@ -5105,16 +5299,18 @@
       "_app.js",
       "_CurrencyFormatter.js",
       "__plugin-vue_export-helper.js",
+      "_SettingRow.js",
+      "_index.js",
       "_IconButton.js",
       "_Model.js",
       "_common.js",
       "_index2.js",
-      "_index.js",
       "_Str.js",
       "_Arr.js",
       "_Asset.js",
       "_Url.js",
       "_vue-router.js",
+      "_useExport.js",
       "_Animation.js",
       "_TransitionAccordion.js",
       "_MediaButton.js",
@@ -5125,14 +5321,12 @@
       "_productService.js",
       "_preload-helper.js",
       "_Alert.js",
-      "_SettingRow.js",
       "_Activity.js",
       "_Badge.js",
       "_RouteCell.js",
       "_DynamicTemplateParser.js",
       "_colorPresets.js",
       "_MediaInput.js",
-      "_useExport.js",
       "_AdminNotice.js",
       "_ProductVariationSelector.js",
       "_Field.js",
@@ -5805,6 +5999,7 @@
       "_CurrencyFormatter.js",
       "_Model.js",
       "_useExport.js",
+      "_saveButtonShortcutMixin.js",
       "_module-dayjs.js",
       "_vendor-dayjs.js",
       "_vue-router.js",
@@ -5815,7 +6010,6 @@
       "_TransitionAccordion.js",
       "_preload-helper.js",
       "_AddressComponent.js",
-      "_saveButtonShortcutMixin.js",
       "_productService.js"
     ],
     "css": [
@@ -6212,7 +6406,8 @@
     "src": "resources/public/pricing-table/PricingTable.js",
     "isEntry": true,
     "imports": [
-      "resources/public/pricing-table/tab/Tab.js"
+      "resources/public/pricing-table/tab/Tab.js",
+      "_tabKeys.js"
     ]
   },
   "resources/public/pricing-table/pricing-table.scss": {
@@ -6224,7 +6419,10 @@
     "file": "Tab.js",
     "name": "Tab",
     "src": "resources/public/pricing-table/tab/Tab.js",
-    "isEntry": true
+    "isEntry": true,
+    "imports": [
+      "_tabKeys.js"
+    ]
   },
   "resources/public/print/Print.js": {
     "file": "Print.js",
@@ -6324,14 +6522,19 @@
     "src": "resources/public/single-product/SingleProduct.js",
     "isEntry": true,
     "imports": [
-      "_lightbox.js"
+      "_tabKeys.js",
+      "_lightbox.js",
+      "_productVariationContent.js"
     ]
   },
   "resources/public/single-product/advanced-variation-public.js": {
     "file": "advanced-variation-public.js",
     "name": "advanced-variation-public",
     "src": "resources/public/single-product/advanced-variation-public.js",
-    "isEntry": true
+    "isEntry": true,
+    "imports": [
+      "_productVariationContent.js"
+    ]
   },
   "resources/public/single-product/advanced-variations.scss": {
     "file": "assets/advanced-variations.css",
@@ -6362,6 +6565,17 @@
     "file": "xzoom.js",
     "name": "xzoom",
     "src": "resources/public/single-product/xzoom/xzoom.js",
+    "isEntry": true
+  },
+  "resources/public/tabs/style/tabs.scss": {
+    "file": "assets/tabs.css",
+    "src": "resources/public/tabs/style/tabs.scss",
+    "isEntry": true
+  },
+  "resources/public/tabs/tabs.js": {
+    "file": "tabs2.js",
+    "name": "tabs",
+    "src": "resources/public/tabs/tabs.js",
     "isEntry": true
   },
   "resources/reviews-pro/reviews-pro.js": {

@@ -41,6 +41,15 @@ class CartResource extends BaseResourceApi
         static::$cartCache = false;
     }
 
+    /**
+     * Make $cart the request's cart, so every CartHelper::getCart() call with
+     * no hash resolves it. For callers that resolve the cart themselves.
+     */
+    public static function primeCache(Cart $cart): void
+    {
+        static::$cartCache = $cart;
+    }
+
     public static function getQuery(): Builder
     {
         return Cart::query();
@@ -151,6 +160,20 @@ class CartResource extends BaseResourceApi
         $cart->cart_hash = md5(time() . wp_generate_uuid4());
 
         $cart->save();
+
+        // The refresh above drops the coupon discounts, so apply the cart's coupons again.
+        // That pass skips shipping and restores the tax the pop-up uses to skip its own
+        // recalculation, so price shipping and tax again, as the checkout page does on load.
+        if ($cart->coupons) {
+            $cart->reValidateCoupons();
+
+            do_action('fluent_cart/cart/cart_data_items_updated', [
+                'cart'       => $cart,
+                'scope'      => 'loading',
+                'scope_data' => ''
+            ]);
+        }
+
         return $cart;
 
     }

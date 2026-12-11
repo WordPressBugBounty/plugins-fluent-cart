@@ -2,9 +2,9 @@
 Contributors: wpmanageninja, techjewel
 Tags: ecommerce, online store, subscriptions, digital downloads, licensing
 Requires at least: 6.7
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.3.4
+Stable tag: 2.3.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -328,6 +328,33 @@ This service is provided by PayPal: [Terms of Service](https://www.paypal.com/le
 8. VAT/TAX Settings
 
 == Changelog ==
+
+= 2.3.5 (Dec 11, 2026) =
+* Adds Buy Section inner blocks for Variation Price, Variation Selector, Quantity, and Bundle Items.
+* Adds Editor warnings for missing Buy Section blocks.
+* Adds Product and variation pickers to SKU, Stock, and Package Description blocks.
+* Adds Gallery Content, Gallery Controls, and variation-specific thumbnails.
+* Adds Tabs block with Tab, Tab Header, and Tab Content.
+* Adds Status tabs, sorting, and search to the customer portal, including license filtering and sorting.
+* Adds Automatic completion of zero-total renewals.
+* Adds Get Order Receipt tool to the MCP server.
+* Adds WP-CLI command for repairing advanced variation links.
+* Adds Receipt resend action to the order page.
+* Adds Version compatibility checks for add-on installations and updates.
+* Improves Product title limit to 255 characters.
+* Improves Checkout keyboard and screen reader accessibility.
+* Fixes Subscription dates, renewal text, and imported cancellation statuses.
+* Fixes Recurring coupons on free trials and pop-up checkout discounts.
+* Fixes Refund status handling for gateway-canceled refunds.
+* Fixes Stock calculations for repeated variations in orders.
+* Fixes Cart drawer, mini cart badge, and floating cart button issues.
+* Fixes Product block variation selection and synchronization.
+* Fixes Review block visibility and standalone purchase button styling.
+* Fixes Bulk Edit loading and missing variations in product pickers.
+* Fixes Translation issues across admin, storefront, licenses, and order bumps.
+* Fixes Missing license generation and bundle license terms.
+* Fixes Subscription upgrade links blocked by unpaid upgrade orders.
+* Improves Regular security improvements.
 
 = 2.3.4 (Dec 3, 2026) =
 * Adds Add-on for Stripe Managed Payments with Merchant of Record (MoR) support.

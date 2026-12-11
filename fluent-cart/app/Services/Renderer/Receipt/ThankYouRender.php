@@ -249,7 +249,7 @@ class ThankYouRender
                 echo sprintf(
                 /* translators: %s is the customer's full name */
                         esc_html__('Hello %s!', 'fluent-cart'),
-                        esc_html($order->customer->full_name)
+                        esc_html($order->getBuyerName())
                 );
                 ?>
             </div>
@@ -729,13 +729,35 @@ class ThankYouRender
                                     </span>
                                 <?php endif; ?>
 
-                                <?php if (!empty($subs->next_billing_date)) : ?>
+                                <?php if (!empty($subs->next_billing_date) && $subs->willRenew()) : ?>
                                     <p class="fct-thank-you-page-order-items-subscriptions-billing-infos-next-billing"><?php
+                                        // A manual subscription renews only when the customer pays the invoice.
+                                        if ($subs->isManual()) :
+                                        echo sprintf(
+                                        /* translators: %1$s is the due date and time of the next manual payment */
+                                                esc_html__('- Next payment due on %1$s', 'fluent-cart'),
+                                                '<bdi>' . esc_html(
+                                                        \FluentCart\App\Services\DateTime\DateFormatter::format($subs->next_billing_date, true, $order)
+                                                ) . '</bdi>'
+                                        );
+                                        else :
                                         echo sprintf(
                                         /* translators: 1: Next billing date */
                                                 esc_html__('- Auto renews on %1$s', 'fluent-cart'),
                                                 '<bdi>' . esc_html(
                                                         \FluentCart\App\Services\DateTime\DateFormatter::format($subs->next_billing_date, true, $order)
+                                                ) . '</bdi>'
+                                        );
+                                        endif;
+                                        ?>
+                                    </p>
+                                <?php elseif ($subs->accessValidUntil()) : ?>
+                                    <p class="fct-thank-you-page-order-items-subscriptions-billing-infos-next-billing"><?php
+                                        echo sprintf(
+                                        /* translators: %1$s is the date the customer's access ends */
+                                                esc_html__('- Access valid until %1$s', 'fluent-cart'),
+                                                '<bdi>' . esc_html(
+                                                        \FluentCart\App\Services\DateTime\DateFormatter::format($subs->accessValidUntil(), false, $order)
                                                 ) . '</bdi>'
                                         );
                                         ?>
@@ -1033,7 +1055,7 @@ class ThankYouRender
                 <?php endif; ?>
             <?php else: ?>
                 <div class="fct-thank-you-page-order-items-addresses-ship-to-name">
-                    <?php echo esc_html($order->customer->full_name); ?>
+                    <?php echo esc_html($order->getBuyerName()); ?>
                 </div>
                 <div class="fct-thank-you-page-order-items-addresses-ship-to-email">
                     <?php echo esc_html($order->customer->email); ?>

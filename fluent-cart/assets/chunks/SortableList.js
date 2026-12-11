@@ -1,4 +1,4 @@
-import{a as dt,x as Zt,N as Ye,H as gt,F as Pt,O as Nt,r as mt,j as vt,p as Qt,k as Jt,C as bt,Y as en,u as Ge,A as tn,t as We,v as nn,D as on,f as rn,P as an,B as ln,n as sn}from"./vendor-vue.js?ver=2.3.4";import{t as yt}from"./Translator.js?ver=2.3.4";import{_ as un}from"./DynamicIcon.js?ver=2.3.4";/*!
+import{a as dt,x as Zt,N as Ye,H as gt,F as Pt,O as Nt,r as mt,j as vt,p as Qt,k as Jt,C as bt,Y as en,u as Ge,A as tn,t as We,v as nn,D as on,f as rn,P as an,B as ln,n as sn}from"./vendor-vue.js?ver=2.3.5";import{t as yt}from"./Translator.js?ver=2.3.5";import{_ as un}from"./DynamicIcon.js?ver=2.3.5";/*!
   * vue-draggable-next v2.2.0
   * (c) 2023 Anish George
   * @license MIT

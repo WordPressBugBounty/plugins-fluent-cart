@@ -222,7 +222,8 @@ class CheckoutRenderer
             'cart' => $this->cart
         ]);
         ?>
-        <div <?php RenderHelper::renderAtts($atts); ?> role="main"
+        <?php // The theme's own <main> holds this; a second main confuses screen readers ?>
+        <div <?php RenderHelper::renderAtts($atts); ?> role="region"
             aria-label="<?php esc_attr_e('Checkout Page', 'fluent-cart'); ?>">
             <?php
             $hookData = [
@@ -894,10 +895,8 @@ class CheckoutRenderer
 
     public function renderPaymentMethods($atts = [])
     {
-        if ($this->cart->getEstimatedTotal() <= 0) {
-            if (!$this->cart->hasSubscription() || $this->cart->getEstimatedRecurringTotal() <= 0) {
-                return '';
-            }
+        if (!$this->cart->requirePayment()) {
+            return '';
         }
 
         $activePaymentMethods = PaymentMethods::getActiveMethodInstance($this->cart);
@@ -916,9 +915,9 @@ class CheckoutRenderer
             <div id="fluent_payment_methods" class="fluent_payment_methods fct-collapse__inner"<?php echo $taxByGateway ? ' data-fct-tax-by-gateway' : ''; ?>>
                 <div class="fct_checkout_form_section" aria-labelledby="payment_methods_label" role="radiogroup">
                     <div class="fct_form_section_header">
-                        <h4 id="payment_methods_label" class="fct_form_section_header_label">
+                        <h2 id="payment_methods_label" class="fct_form_section_header_label">
                             <?php esc_html_e('Payment', 'fluent-cart'); ?>
-                        </h4>
+                        </h2>
                     </div>
                     <div class="fct_form_section_body">
                         <div

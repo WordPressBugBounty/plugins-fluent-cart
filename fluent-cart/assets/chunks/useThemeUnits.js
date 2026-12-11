@@ -1,0 +1,1 @@
+const{useSettings:t}=wp.blockEditor,{__experimentalUseCustomUnits:e}=wp.components;function n(){const[s]=t("spacing.units");return e({availableUnits:s||["%","px","em","rem","vh","vw"]})}export{n as u};

@@ -109,9 +109,9 @@ class FormFieldRenderer
             ?>
             <?php if (!empty($label)) : ?>
                 <div class="fct_form_section_header">
-                    <h4 class="fct_form_section_header_label" <?php echo $headingId ? 'id="' . esc_attr($headingId) . '"' : ''; ?>>
+                    <h2 class="fct_form_section_header_label" <?php echo $headingId ? 'id="' . esc_attr($headingId) . '"' : ''; ?>>
                         <?php echo wp_kses_post($label) ?>
-                    </h4>
+                    </h2>
                     <?php if (!empty($sectionData['action_callback'])) {
                         call_user_func($sectionData['action_callback'], $sectionData);
                     } ?>

@@ -1,1 +1,1 @@
-import"./chunks/module-dayjs.js?ver=2.3.4";import{d}from"./chunks/vendor-dayjs.js?ver=2.3.4";import"./chunks/Translator.js?ver=2.3.4";import"./chunks/vendor-vue.js?ver=2.3.4";import"./chunks/Arr.js?ver=2.3.4";import"./chunks/CurrencyFormatter.js?ver=2.3.4";export{d as default};
+import"./chunks/module-dayjs.js?ver=2.3.5";import{d}from"./chunks/vendor-dayjs.js?ver=2.3.5";import"./chunks/Translator.js?ver=2.3.5";import"./chunks/vendor-vue.js?ver=2.3.5";import"./chunks/Arr.js?ver=2.3.5";import"./chunks/CurrencyFormatter.js?ver=2.3.5";export{d as default};

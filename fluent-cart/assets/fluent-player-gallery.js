@@ -1,1 +1,1 @@
-import"./chunks/preload-helper.js?ver=2.3.4";import"./chunks/Translator.js?ver=2.3.4";import"./chunks/fluent-player-gallery.js?ver=2.3.4";import"./chunks/vendor-vue.js?ver=2.3.4";import"./chunks/Arr.js?ver=2.3.4";import"./chunks/galleryTabs.js?ver=2.3.4";import"./chunks/Rest.js?ver=2.3.4";
+import"./chunks/preload-helper.js?ver=2.3.5";import"./chunks/Translator.js?ver=2.3.5";import"./chunks/fluent-player-gallery.js?ver=2.3.5";import"./chunks/vendor-vue.js?ver=2.3.5";import"./chunks/Arr.js?ver=2.3.5";import"./chunks/galleryTabs.js?ver=2.3.5";import"./chunks/Rest.js?ver=2.3.5";

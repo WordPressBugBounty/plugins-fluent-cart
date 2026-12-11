@@ -1,1 +1,1 @@
-import{j as e,t}from"./vendor-vue.js?ver=2.3.4";import{_ as o}from"./_plugin-vue_export-helper.js?ver=2.3.4";const r={};function c(n,s){return t(),e("p",null,"My custom Component prefix")}const f=o(r,[["render",c]]);export{f as default};
+import{j as e,t}from"./vendor-vue.js?ver=2.3.5";import{_ as o}from"./_plugin-vue_export-helper.js?ver=2.3.5";const r={};function c(n,s){return t(),e("p",null,"My custom Component prefix")}const f=o(r,[["render",c]]);export{f as default};

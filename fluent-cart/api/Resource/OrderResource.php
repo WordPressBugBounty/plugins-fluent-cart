@@ -1541,7 +1541,7 @@ class OrderResource extends BaseResourceApi
     {
         $productIds = OrderService::pluckProductIds($order);
         if (!empty($productIds)) {
-//            (new StockChanged($productIds))->dispatch();
+            (new StockChanged($productIds))->dispatch();
         }
     }
 
@@ -2050,7 +2050,8 @@ class OrderResource extends BaseResourceApi
 
             // Dispatch inside transaction so stock restore is atomic with deletion.
             // Must run before deleteOrderRelatedData() which removes stock_movement meta and order items.
-            (new OrderDeleting($order, $connectedOrderIds, $isTestMode, $order->type))->dispatch();
+            $deletingEvent = new OrderDeleting($order, $connectedOrderIds, $isTestMode, $order->type);
+            $deletingEvent->dispatch();
 
             // Pre-load relations before cleanup so the OrderDeleted event has address data
             $deletedOrder->load('customer', 'shipping_address', 'billing_address');
@@ -2065,9 +2066,8 @@ class OrderResource extends BaseResourceApi
                     (new OrderDeleted($deletedOrder, $connectedOrderIds))->dispatch();
                 }
             }
-            if (!empty($deletedOrderItems)) {
-                static::triggerEventsOnStockChanged($deletedOrderItems);
-            }
+            // OrderDeleting also restocks bundle children, which the order items do not name
+            static::triggerEventsOnStockChanged($deletedOrderItems, $deletingEvent->restockedProductIds);
 
             return static::makeSuccessResponse(
                 '',
@@ -2259,16 +2259,12 @@ class OrderResource extends BaseResourceApi
         return OrderMetaResource::create($params);
     }
 
-    private static function triggerEventsOnStockChanged($orderItems)
+    private static function triggerEventsOnStockChanged($orderItems, array $extraProductIds = [])
     {
-        if (!empty($orderItems)) {
-            $productIds = [];
-            foreach ($orderItems as $orderItem) {
-                $productIds[] = Arr::get($orderItem, 'post_id');
-            }
-            if (!empty($productIds)) {
-//                (new StockChanged($productIds))->dispatch();
-            }
+        $productIds = array_merge($extraProductIds, OrderService::productIdsWithBundleChildren((array) $orderItems));
+        $productIds = array_values(array_unique(array_filter(array_map('intval', $productIds))));
+        if (!empty($productIds)) {
+            (new StockChanged($productIds))->dispatch();
         }
     }
 
@@ -2528,10 +2524,8 @@ class OrderResource extends BaseResourceApi
                             }
                         }
 
+                        // No stock event here: shipping moves units between on_hold and committed, available stays the same
                         (new OrderStatusUpdated($order, $oldStatus, $newStatus, Arr::get($params, 'manage_stock'), $actionActivity, $changeType))->dispatch();
-
-                        $orderItems = json_decode(json_encode(Arr::get($order, 'order_items', [])), true);
-                        static::triggerEventsOnStockChanged($orderItems);
                     }
 
                     return static::makeSuccessResponse(

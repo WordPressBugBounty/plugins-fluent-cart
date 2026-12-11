@@ -389,6 +389,12 @@ class ModalCheckoutRenderer
         $paymentType = Arr::get($otherInfo, 'payment_type', '');
         $itemPrice = Arr::get($this->cart->cart_data, '0.unit_price', 0);
 
+        // A coupon stores the recurring discount on the item, not in other_info.
+        $recurringDiscounts = Arr::get($this->cart->cart_data, '0.recurring_discounts');
+        if ($recurringDiscounts) {
+            $otherInfo['recurring_discounts'] = $recurringDiscounts;
+        }
+
         if ($paymentType === 'subscription') {
             $subscriptionInfo = Helper::generateSubscriptionInfo($otherInfo, $itemPrice);
             $setupFeeInfo = Helper::generateSetupFeeInfo($otherInfo);
@@ -658,9 +664,9 @@ class ModalCheckoutRenderer
             <!-- Billing Details -->
             <div class="fct-modal-billing-details">
                 <header class="fct-modal-billing-header">
-                    <h4 class="fct-modal-billing-title">
+                    <h2 class="fct-modal-billing-title">
                         <?php echo esc_html__('Billing information', 'fluent-cart');?>
-                    </h4>
+                    </h2>
                 </header>
 
                 <?php
@@ -702,10 +708,8 @@ class ModalCheckoutRenderer
 
     public function renderPaymentMethods() 
     {
-        if ($this->cart->getEstimatedTotal() <= 0) {
-            if (!$this->cart->hasSubscription() || $this->cart->getEstimatedRecurringTotal() <= 0) {
-                return '';
-            }
+        if (!$this->cart->requirePayment()) {
+            return '';
         }
 
         $activePaymentMethods = PaymentMethods::getActiveMethodInstance($this->cart);

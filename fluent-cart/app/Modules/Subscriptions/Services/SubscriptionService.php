@@ -89,6 +89,9 @@ class SubscriptionService
         $parentOrder = $subscriptionModel->order;
 
         if (!$parentOrder) {
+            if ($lockName) {
+                $wpdb->query($wpdb->prepare("SELECT RELEASE_LOCK(%s)", $lockName));
+            }
             return new \WP_Error('parent_order_not_found', __('Parent order not found for this subscription.', 'fluent-cart'));
         }
 

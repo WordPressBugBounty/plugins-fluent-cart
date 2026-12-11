@@ -1,0 +1,1 @@
+const o=["fluent-cart/product-info","fluent-cart/products","fluent-cart/shopapp-product-container","fluent-cart/shopapp-product-loop","fluent-cart/product-carousel"],e=t=>!t.includes("fluent-cart/buy-section")&&t.some(c=>o.includes(c));export{e as i};
